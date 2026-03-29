@@ -1,7 +1,7 @@
 import os
 import sys
 
-os.chdir(r"C:\Users\work\OneDrive\Pictures\Desktop\lng_jeotermal_project")
+os.chdir(r"C:\Users\work\OneDrive\Pictures\Desktop\cubesat-ecostress-geothermal-pipeline")
 
 print("Current directory:", os.getcwd())
 from src.data_ingestion import run_ingestion
